@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "account-history-export",
-      "source": ".",
+      "source": "./account-history-export",
       "description": "Pull a time-boxed history from any website account into a Claude Sheet plus a charted summary report."
     }
   ]

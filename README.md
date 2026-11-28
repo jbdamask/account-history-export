@@ -23,12 +23,10 @@ It handles both kinds of site you'll run into: ones where the records are web pa
 
 ### Claude desktop app
 
-1. Open the Claude desktop app.
-2. Click **Customize** in the sidebar, then **Plugins**.
-3. Click **Add marketplace** and paste: `jbdamask/account-history-export`
-4. Find **account-history-export** in the plugin list and click **Install**.
-
-To get updates later, open the marketplace under **Customize → Plugins** and click **Update**.
+1. Open **Customize**, then **Plugins**.
+2. Click **Add** (top right), then **Add marketplace**.
+3. Paste `jbdamask/account-history-export` and click **Sync**.
+4. Install **account-history-export** from the plugin list.
 
 ### Claude Code
 
