@@ -14,16 +14,23 @@ It handles both kinds of site you'll run into: ones where the records are web pa
 
 ## Prerequisites
 
-- **The Claude desktop app**, with your Mac or PC connected, so the skill can read files from your Downloads folder.
+- **The Claude desktop app** (Mac or Windows). The skill needs your computer to read the files it downloads, so it won't work in Claude on the web.
 - **The Claude in Chrome extension**, installed and connected. The skill checks for it first and stops if it isn't there.
-- **Claude Sheets and Claude Docs** available in your Claude account. The spreadsheet and report are built with them.
+- **Claude Sheets and Claude Docs** in your Claude account. The spreadsheet and report are built with them.
 - **An account on the site**, which you sign into yourself in Chrome.
 
 ## Install
 
-**In the Claude app:** zip the `skills/account-history-export` folder and add it to Claude as a custom skill.
+### Claude desktop app
 
-**As a plugin** (for hosts that support plugin marketplaces):
+1. Open the Claude desktop app.
+2. Click **Customize** in the sidebar, then **Plugins**.
+3. Click **Add marketplace** and paste: `jbdamask/account-history-export`
+4. Find **account-history-export** in the plugin list and click **Install**.
+
+To get updates later, open the marketplace under **Customize → Plugins** and click **Update**.
+
+### Claude Code
 
 ```
 /plugin marketplace add jbdamask/account-history-export
