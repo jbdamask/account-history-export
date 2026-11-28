@@ -1,0 +1,21 @@
+{
+  "name": "account-history-export",
+  "version": "0.1.0",
+  "description": "Pull a time-boxed history (orders, statements, bills, transactions) from any website account via Claude in Chrome into a Claude Sheet plus a charted summary report.",
+  "author": {
+    "name": "John Damask",
+    "url": "https://github.com/jbdamask"
+  },
+  "homepage": "https://github.com/jbdamask/account-history-export",
+  "repository": "https://github.com/jbdamask/account-history-export",
+  "keywords": [
+    "claude-in-chrome",
+    "export",
+    "statements",
+    "bills",
+    "orders",
+    "spreadsheet",
+    "report"
+  ],
+  "license": "MIT"
+}

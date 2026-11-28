@@ -1,0 +1,15 @@
+{
+  "name": "account-history-export",
+  "description": "Pull a time-boxed history (orders, statements, bills) from any website account into a Claude Sheet plus a charted summary report.",
+  "owner": {
+    "name": "John Damask",
+    "url": "https://github.com/jbdamask"
+  },
+  "plugins": [
+    {
+      "name": "account-history-export",
+      "source": ".",
+      "description": "Pull a time-boxed history from any website account into a Claude Sheet plus a charted summary report."
+    }
+  ]
+}
