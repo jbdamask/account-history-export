@@ -4,26 +4,16 @@
   <img src="assets/nice-neat.png" alt="Three parcels wrapped in brown paper and tied with twine" width="300">
 </p>
 
-A Claude skill that turns a year of Amazon orders, bank statements or utility bills into a spreadsheet and a report.
+A Claude skill that navigates a website as you, downloads invoices, transactions, statements, etc, puts all line items into a spreadsheet, analyzes the data, and creates a report of the results.
 
-You give it a website and a time window. It opens the site in your own Chrome, finds the records for that window, downloads them, puts every line item in a Claude Sheet, and writes a short report with charts.
-
-It handles both kinds of site you'll run into: ones where the records are web pages (it reads each page), and ones that offer PDF statements (it downloads them and pulls the numbers out). Every record is checked against its own total before it goes in the Sheet.
-
-## What you get
-
-1. **The raw data** in your Downloads folder: the site's own files (bundled into one zip) or a JSON file of what was scraped.
-2. **A Claude Sheet** with one row per item or charge, one row per order or bill, and a Summary tab built from live formulas.
-3. **A report** (a Claude doc) with the headline numbers, charts over time and by category, and notes on anything that didn't add up.
 
 ## Prerequisites
 
-- **The Claude desktop app** (Mac or Windows). The skill needs your computer to read the files it downloads, so it won't work in Claude on the web.
-- **The Claude in Chrome extension**, installed and connected. The skill checks for it first and stops if it isn't there.
-- **Claude Sheets and Claude Docs** in your Claude account. The spreadsheet and report are built with them.
+- **The Claude desktop app** (Mac or Windows). The skill needs your computer to read the files it downloads, so it may not work in Claude on the web.
+- **The Claude in Chrome extension**
 - **An account on the site**, which you sign into yourself in Chrome.
 
-## Install
+## Skill installation
 
 ### Claude desktop app
 
@@ -39,17 +29,17 @@ It handles both kinds of site you'll run into: ones where the records are web pa
 /plugin install account-history-export@account-history-export
 ```
 
-## Run it
+## Running it
 
-Ask Claude for the history you want, in plain words:
+> /account-history-export 2026 bank statements from my wells fargo bank account
 
-> Get all my Amazon orders from 2026 and put them in a spreadsheet.
+> /account-history-export electric bills from Eversource for the last 12 months
 
-> Download my electric bills from my utility's website for the last 12 months.
+> /account-history-export all Amazon orders from 2026
 
-Claude opens the site in a new Chrome tab. If you're signed out, it waits while you log in. Then it finds the records, downloads them, and asks once for access to your Downloads folder. When it's done you get links to the Sheet and the report.
+Claude opens the site in a new Chrome tab and will ask you to login. The agent then figures out how to navigate the website to find the records it needs and downloads them.
 
-A long history takes a while: several hundred records can take 15 minutes or more.
+A long history takes a while: several hundred records can take 15 minutes or more. Don't walk away for too long or the agent may time out.
 
 ## What it won't do
 
@@ -62,6 +52,7 @@ A long history takes a while: several hundred records can take 15 minutes or mor
 - Every site is different. On a site the skill hasn't seen, finding the records can take some trial and error the first time.
 - Categories (such as "Household Supplies") are assigned by Claude from item names, because most sites don't provide them. You can edit them in the Sheet and the summary updates.
 - Sites that only offer data through a slow request process (like Amazon's "Request your data") aren't covered. The skill works from what you can see on the site.
+- The skill attempts to bundle downloads into one call on Chrome but sometimes it can't. In these cases you'll need to approve Chrome to download multiple files from a site (Claude will give you instructions)
 
 ## License
 
