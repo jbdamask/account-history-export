@@ -1,4 +1,4 @@
-# account-history-export
+# Account History Export Skill
 
 <p align="center">
   <img src="assets/nice-neat.png" alt="Three parcels wrapped in brown paper and tied with twine" width="300">
