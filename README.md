@@ -1,5 +1,9 @@
 # account-history-export
 
+<p align="center">
+  <img src="assets/nice-neat.png" alt="Three parcels wrapped in brown paper and tied with twine" width="300">
+</p>
+
 A Claude skill that turns a year of Amazon orders, bank statements or utility bills into a spreadsheet and a report.
 
 You give it a website and a time window. It opens the site in your own Chrome, finds the records for that window, downloads them, puts every line item in a Claude Sheet, and writes a short report with charts.
